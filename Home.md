@@ -14,3 +14,5 @@ The three primary classes you need to extend for creating a template block of yo
 
 ### AbstractModel/SimpleModel
 The model class is used for baking a template model to the textures dictated by the BlockState. It is recommended to use an extension of `SimpleModel`, because it rolls basic implementations of the required `AbstractModel` methods. The primary components you need to extend `SimpleModel` are a `Mesh` of the block model, along with a `Supplier<MeshTransformer>` to dictate how to apply textures of the original block to the template's mesh. See [`SlopeModel`](https://github.com/CottonMC/Templates/blob/master/src/main/java/io/github/cottonmc/templates/model/SlopeModel.java) for an example.
+
+Models should be registered on client initialization with the `Templates.provider.registerTemplateModels()` method.
